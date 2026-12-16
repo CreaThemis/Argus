@@ -1,0 +1,52 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build directories
+build/
+out/
+cmake-build-*/
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# C/C++ artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.dSYM/
+
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+xcuserdata/
+
+# Testing
+Testing/
+*.log
+
+# IDE / Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment / Local
+.env
+.env.local

@@ -1,0 +1,14 @@
+{
+  "cmake.configureOnOpen": true,
+  "cmake.useCMakePresets": "always",
+  "cmake.defaultVariants": {
+    "buildType": {
+      "default": "debug"
+    }
+  },
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/macos-arm64-debug/compile_commands.json",
+  "C_Cpp.default.cStandard": "c11",
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true
+}

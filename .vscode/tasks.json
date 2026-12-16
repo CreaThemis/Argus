@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: Configure (Debug)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "macos-arm64-debug"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: Build (Debug)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "macos-arm64-debug"],
+      "dependsOn": ["CMake: Configure (Debug)"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "CMake: Build (Release)",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "macos-arm64-release"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "CTest: Run (Debug)",
+      "type": "shell",
+      "command": "ctest",
+      "args": ["--preset", "macos-arm64-debug"],
+      "dependsOn": ["CMake: Build (Debug)"],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}

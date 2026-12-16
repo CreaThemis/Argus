@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug argus-cli (LLDB)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/macos-arm64-debug/argus-cli",
+      "args": ["--version"],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "CMake: Build (Debug)"
+    },
+    {
+      "name": "Debug argus_unit_tests (LLDB)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/macos-arm64-debug/tests/unit/argus_unit_tests",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "CMake: Build (Debug)"
+    }
+  ]
+}

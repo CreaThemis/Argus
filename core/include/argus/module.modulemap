@@ -1,0 +1,4 @@
+module ArgusCore {
+    header "argus.h"
+    export *
+}
